@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MD. Humayon Kobir | Entrepreneur & Strategist</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        
+        body { 
+            background: #050505; 
+            color: #fff; 
+            line-height: 1.6; 
+            overflow-x: hidden;
+            background: radial-gradient(circle at 50% 50%, #1a0a05 0%, #050505 100%);
+        }
+
+        .container { max-width: 800px; margin: 0 auto; padding: 50px 20px; }
+
+        @keyframes revealText {
+            from { opacity: 0; filter: blur(10px); transform: translateY(20px); }
+            to { opacity: 1; filter: blur(0); transform: translateY(0); }
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-12px); }
+            100% { transform: translateY(0px); }
+        }
+
+        header { 
+            text-align: center; 
+            margin-bottom: 50px; 
+            animation: revealText 1.2s ease-out;
+        }
+
+        .profile-frame { 
+            width: 200px; height: 200px; 
+            margin: 0 auto 25px; 
+            border: 3px solid #ff4d05; 
+            border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; 
+            overflow: hidden; 
+            box-shadow: 0 0 30px rgba(255, 77, 5, 0.4); 
+            background: #111;
+            animation: float 4s ease-in-out infinite;
+        }
+        .profile-frame img { width: 100%; height: 100%; object-fit: cover; }
+
+        header h1 { 
+            font-size: 32px; 
+            letter-spacing: 1px; 
+            margin-top: 10px;
+            color: #ffffff;
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+        }
+        header h1 span { color: #ffffff; font-weight: 700; }
+        
+        .tagline { 
+            color: #ff4d05; 
+            font-weight: 600; 
+            text-transform: uppercase; 
+            font-size: 13px; 
+            letter-spacing: 3px;
+            animation: revealText 1.5s ease-out;
+        }
+
+        section { 
+            margin-bottom: 35px; 
+            background: rgba(255, 255, 255, 0.02); 
+            padding: 30px; 
+            border-radius: 20px; 
+            border: 1px solid rgba(255, 255, 255, 0.05); 
+            backdrop-filter: blur(15px);
+            transition: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            animation: revealText 1s ease-out forwards;
+        }
+        section:hover {
+            border-color: rgba(255, 77, 5, 0.5);
+            background: rgba(255, 255, 255, 0.04);
+            transform: scale(1.02) translateY(-5px);
+        }
+
+        h2 { 
+            font-size: 20px; 
+            margin-bottom: 15px; 
+            border-left: 5px solid #ff4d05; 
+            padding-left: 15px; 
+            color: #ff4d05; 
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            text-shadow: 0 0 8px rgba(255, 77, 5, 0.4);
+        }
+        
+        p { color: #ececec; margin-bottom: 15px; text-align: left; font-size: 15px; }
+
+        .brand-wrapper {
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 15px;
+            overflow: hidden;
+            border: 1px solid rgba(255, 77, 5, 0.2);
+            margin-bottom: 20px;
+        }
+
+        .brand-banner {
+            width: 100%;
+            height: auto;
+            max-height: 250px;
+            display: block;
+            object-fit: cover;
+            border-bottom: 2px solid #ff4d05;
+        }
+
+        .brand-content {
+            padding: 20px;
+        }
+
+        .info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-top: 15px; }
+        .info-item { 
+            background: rgba(0,0,0,0.5); 
+            padding: 15px; 
+            border-radius: 12px; 
+            border: 1px solid rgba(255, 255, 255, 0.03);
+            transition: 0.3s;
+        }
+        .info-item h4 { color: #ff4d05; font-size: 12px; margin-bottom: 5px; text-transform: uppercase; }
+
+        .skill-item { margin-bottom: 15px; }
+        .skill-name { display: flex; justify-content: space-between; font-size: 14px; margin-bottom: 8px; font-weight: 500; }
+        .bar-bg { width: 100%; height: 10px; background: #111; border-radius: 10px; overflow: hidden; border: 1px solid rgba(255,255,255,0.05); }
+        .bar-fill { 
+            height: 100%; 
+            background: linear-gradient(90deg, #ff4d05, #ff8c05); 
+            border-radius: 10px; 
+            box-shadow: 0 0 15px rgba(255, 77, 5, 0.6);
+        }
+
+        .contact-box { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-top: 10px; }
+        .btn { 
+            padding: 16px; border-radius: 15px; text-decoration: none; color: #fff; 
+            font-weight: 700; text-align: center; transition: 0.4s; 
+            display: flex; align-items: center; justify-content: center; gap: 10px; 
+        }
+        .btn-fb { background: linear-gradient(45deg, #1877F2, #0a52b1); }
+        .btn-wa { background: linear-gradient(45deg, #25D366, #128C7E); }
+        .btn:hover { transform: translateY(-8px); box-shadow: 0 12px 25px rgba(255, 255, 255, 0.1); }
+
+        footer { text-align: center; margin-top: 50px; color: #444; font-size: 11px; }
+
+        @media (max-width: 600px) { 
+            .info-grid, .contact-box { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="profile-frame">
+                <img src="https://i.postimg.cc/QByjG46T/1000068560.png" alt="MD. Humayon Kobir">
+            </div>
+            <h1>MD. <span>Humayon Kobir</span></h1>
+            <p class="tagline">Entrepreneur | Strategist | Designer</p>
+        </header>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>I believe that the synergy of hard work and creativity can turn any big dream into reality. Business is not just my profession but my passion. Currently, I am dedicated to delivering authentic, traditional dairy products directly to consumers' doorsteps through my brand, <strong>'Dughdor.'</strong> Parallelly, I am pursuing my studies in Management at Government Edward College.</p>
+            <p>In my leisure time, I explore the creative realms of video editing and graphic design. As a sports enthusiast, I draw my energy from football and cricket. My ultimate goal is to evolve into a successful entrepreneur while staying firmly rooted in my heritage.</p>
+        </section>
+
+        <section id="business">
+            <h2>Entrepreneurship & 'Dughdor'</h2>
+            <div class="brand-wrapper">
+                <img src="https://i.postimg.cc/SxT0T4Ld/20260305-221602-0000.png" alt="Dughdor Brand Image" class="brand-banner">
+                <div class="brand-content">
+                    <p style="margin: 0;">Our primary mission at <strong>'Dughdor' (দুগ্ধর)</strong> is to deliver pure traditional dairy products, specifically ghee, made naturally without any chemicals or additives.</p>
+                </div>
+            </div>
+            <div class="info-grid">
+                <div class="info-item">
+                    <h4>Current Venture</h4>
+                    <p>Co-Founder, Dughdor</p>
+                </div>
+                <div class="info-item">
+                    <h4>Core Motto</h4>
+                    <p>Pure Products, Sustainable Trust</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Skills & Expertise</h2>
+            <div class="skill-item">
+                <div class="skill-name"><span>Business Management & Strategy</span><span>90%</span></div>
+                <div class="bar-bg"><div class="bar-fill" style="width: 90%;"></div></div>
+            </div>
+            <div class="skill-item">
+                <div class="skill-name"><span>Graphics Design & Storytelling</span><span>85%</span></div>
+                <div class="bar-bg"><div class="bar-fill" style="width: 85%;"></div></div>
+            </div>
+            <div class="skill-item">
+                <div class="skill-name"><span>Video Editing & Visual Arts</span><span>80%</span></div>
+                <div class="bar-bg"><div class="bar-fill" style="width: 80%;"></div></div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Get In Touch</h2>
+            <div class="contact-box">
+                <a href="https://www.facebook.com/share/1DjiDAzm3L/" target="_blank" class="btn btn-fb">
+                    <i class="fab fa-facebook-f"></i> Facebook Profile
+                </a>
+                <a href="https://wa.me/8801321527560" target="_blank" class="btn btn-wa">
+                    <i class="fab fa-whatsapp"></i> WhatsApp Me
+                </a>
+            </div>
+        </section>
+
+        <footer>
+            &copy; 2026 MD. Humayon Kobir | Pabna, Bangladesh.
+        </footer>
+    </div>
+
+</body>
+          </html>
